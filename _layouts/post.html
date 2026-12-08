@@ -71,7 +71,8 @@
                 <h1>{{ page.title }}</h1>
                 {% if page.collection == "posts" %}
                 <div class="date">{{ page.date | date: "%d-%b-%Y"}}</div>
-                {% endif %} {{ content }}
+                {% endif %}
+{{ content }}
             </div>
             <nav class="footer-nav">
                 <ul class="footer-nav-right">
