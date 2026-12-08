@@ -338,6 +338,11 @@ span.mono {
   font-size: 1.05rem;
 }
 
+div.mono, div.mono p {
+  @include noto-sans-mono;
+  font-size: 1.00rem;
+}
+
 li p {
   margin-bottom: 0.35rem;
 }
