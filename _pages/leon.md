@@ -29,6 +29,16 @@ However, this won't be a blog where I write about my daily experiences. I find t
 
 Sometimes I will stumble across a stranger's blog, read a few posts, be mildly entertained, and move on. I hope someone out there has that experience with my blog.
 
+## My Projects
+
+My main pride and joy is Leo's Birthday Bash. It's a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one. Here's the series so far:
+
+- [Leo's 20th Birthday Bash](https://dmoj.ca/contest/leo20) was the very first edition, and it was quite yummy. 🥐
+
+Will I host another one next year? Who knows! (Though, let's be real, I probably will.)
+
+Oh, and I also occasionally write about more academic topics on the [Serviette](https://sanguinecha.me/serviette/).
+
 ## My Interests
 
 Here's a list of my interests, in (roughly) descending order of relevance.
@@ -40,6 +50,10 @@ Here's a list of my interests, in (roughly) descending order of relevance.
 - **Project Euler**
 
   On October 22, 2025, I completed [all problems]({% post_url 2025-10-22-project-euler-perfection %}) on Project Euler. If you're reading this, either I still have all of them solved, or I'm working on a problem right now.
+
+- **Competitive Programming**
+
+  I'm not nearly as competitive anymore, so these days, you're more likely to find me as a problem setter than as a contestant.
 
 - **Drawing**
 
@@ -60,10 +74,6 @@ Here's a list of my interests, in (roughly) descending order of relevance.
 - **Rhythm Games**
 
   I used to be obsessed with them, but now I just play whenever. You might spot me at the nearest arcade playing PIU, DDR, Taiko, or maimai. I also play osu!.
-
-- **Competitive Programming**
-
-  I'm not nearly as competitive anymore, so these days, you're more likely to find me as a problem setter than as a contestant, if at all.
 
 ## Contact Me
 
@@ -91,8 +101,6 @@ Otherwise, please do <span style="text-decoration: underline">not</span> contact
 ## Feedback
 
 Feel free to leave feedback on my work, constructive or otherwise.
-
-Please note that I most likely won't respond, and occasionally I may remove comments. This is a personal decision that I hope you can respect.
 
 I promise you that I read everything and I truly appreciate it! ❤️
 
