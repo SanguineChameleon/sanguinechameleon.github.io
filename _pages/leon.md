@@ -48,7 +48,7 @@ Here's a list of my interests, in (roughly) descending order of relevance.
   Hunts I've (seriously) participated in and finished:
 
   - [Galactic Puzzle Hunt 2024](https://2024.galacticpuzzlehunt.com/)
-  - [Paradox Puzzlehunt 2](https://2026.paradoxpuzzlehunt.com/)
+  - [Paradox Puzzle Hunt 2](https://2026.paradoxpuzzlehunt.com/)
   - [Galactic Puzzle Hunt 2026](https://2026.galacticpuzzlehunt.com/)
   - [EC Puzzle Hunt 3](https://ecph.site/)
   - [Holiday Hoopla 2026](https://vitamincsquad.com/)
