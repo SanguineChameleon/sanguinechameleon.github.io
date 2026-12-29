@@ -45,7 +45,15 @@ Here's a list of my interests, in (roughly) descending order of relevance.
 
 - **Puzzle Hunts**
 
-  Hunts I've (seriously) participated in and finished: [Galactic Puzzle Hunt 2024](https://2024.galacticpuzzlehunt.com/), [Paradox Puzzlehunt 2](https://2026.paradoxpuzzlehunt.com/), [Galactic Puzzle Hunt 2026](https://2026.galacticpuzzlehunt.com/), [EC Puzzle Hunt 3](https://ecph.site/). I hope this list grows longer over time. Puzzle hunts are wonderful.
+  Hunts I've (seriously) participated in and finished:
+
+  - [Galactic Puzzle Hunt 2024](https://2024.galacticpuzzlehunt.com/)
+  - [Paradox Puzzlehunt 2](https://2026.paradoxpuzzlehunt.com/)
+  - [Galactic Puzzle Hunt 2026](https://2026.galacticpuzzlehunt.com/)
+  - [EC Puzzle Hunt 3](https://ecph.site/)
+  - [Holiday Hoopla 2026](https://vitamincsquad.com/)
+
+  I hope this list grows longer over time. Puzzle hunts are wonderful.
 
 - **Project Euler**
 
