@@ -52,6 +52,7 @@ Here's a list of my interests, in (roughly) descending order of relevance.
   - [Galactic Puzzle Hunt 2026](https://2026.galacticpuzzlehunt.com/)
   - [EC Puzzle Hunt 3](https://ecph.site/)
   - [Holiday Hoopla 2026](https://vitamincsquad.com/)
+  - [NYE 2026](https://puzzlehunt.azurewebsites.net/nye26/play)
 
   I hope this list grows longer over time. Puzzle hunts are wonderful.
 
@@ -68,7 +69,7 @@ Here's a list of my interests, in (roughly) descending order of relevance.
   You can browse my work on [Instagram](https://www.instagram.com/sanguinechameleon/) or right [here]({% link _pages/art.md %}) on this site. I try to post when I'm not busy with other things :P
 
 - **Archive of Our Own**
-  
+
   Sometimes I might read (and [write](https://archiveofourown.org/users/SanguineChameleon)) on AO3, especially romantic slash fiction. What can I say? I like seeing people be happy.
 
 - **YouTube**
